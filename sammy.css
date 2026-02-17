@@ -1,0 +1,108 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header > div {
+            display: flex;
+            justify-content: center;
+            gap: 11rem;
+            align-items: center;
+            background-color: #fff;
+            padding: 1.7rem 0;
+            font-family: Tahoma;
+        }
+        header > div > div > .content-1 > h2 ~ p {
+            font-weight: bold;
+            font-size: .65rem;
+            font-family: sans-serif;
+        }
+        h2, h2 ~ p {
+            line-height: 1;
+        }
+        h5 {
+            font-size: .78rem;
+            font-family: sans-serif;
+        }
+        header > nav {
+            background-color: antiquewhite;
+        }
+        header > nav > ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        header > nav > ul > li {
+            height: 100%;
+            list-style-type: none;
+        }
+        header > nav > ul > li > a {
+            display: inline-block;
+            padding: 1.27rem 1.44rem;
+            color: white;
+            font-family: sans-serif;
+            /* font-family: verdana; */
+            letter-spacing: .1rem;
+            font-size: .9rem;
+            white-space: nowrap;
+        }
+        header > nav > ul > li > a {
+            text-decoration: none;
+        }
+        .headers-box {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: .85rem;
+        }
+        .extra {
+            align-items: center;
+            gap: .3rem;
+        }
+        .headers-icon-1 {
+            font-size: 2rem;
+            transform: scale(1.2);
+            white-space: nowrap;
+            color:red;
+            letter-spacing: -.21rem;
+            font-weight: bold;
+            font-family: verdana;
+        }
+        .headers-icon-2-3 {
+            font-size: 32px;
+            color:orange;
+            letter-spacing: -.21rem;
+            font-weight: bold;
+            font-family: verdana;
+            margin-top: -.55rem;
+        }
+        .reversed-headers-icon {
+            color: #102E4D;
+            display: inline-block;
+            transform: scaleX(-1);
+        }
+        .color-me {
+            color: orange;
+            white-space: nowrap;
+        }
+        .color-me-2 {
+            color: #999;
+            font-size: .77rem;
+            font-weight: lighter;
+            font-family: sans-serif;
+            padding-top: 0.5rem;
+        }
+        #selected-1 a {
+            background-color: goldenrod;
+            color: black;
+            font-family: sans-serif;
+        }
+        #selected-2 a, header > nav > ul > li > a:hover{
+            background-color: white;
+            color: #102E4D;
+        }
+        main > div {
+            height: 30rem;
+            background-color: cadetblue;
+        }

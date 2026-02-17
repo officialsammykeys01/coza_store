@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Information System</title>
+  </head>
+  <style>
+    .container {
+      background-color: aqua;
+      padding: 2px;
+      margin-top: 20px;
+      width: 800px;
+      margin: 0 auto;
+    }
+    input {
+      width: 100%;
+    }
+    button {
+      background-color: aquamarine;
+      color: aliceblue;
+      padding: 5px;
+    }
+    table {
+      width: 100px;
+      border: 2px solid black;
+    }
+    th,
+    td {
+      border: 2px solid black;
+      padding: 8px;
+    }
+    thead {
+      background-color: bisque;
+    }
+    form {
+      margin-bottom: 100px;
+    }
+    * {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+    h1 {
+      color: blueviolet;
+    }
+    p {
+      font-size: 30px;
+    }
+    button:hover {
+      opacity: 0.5;
+    }
+    tr:hover {
+      background-color: brown;
+      font-size: 20px;
+    }
+  </style>
+  <body>
+    <div class="container">
+
+    
+    <h1>Student Registration</h1>
+    <p>Fill out the form below to register for the course</p>
+    <form>
+      <label> Full Name: <input type="text" name="firstName" /></label><br />
+      <label> Email: <input type="email" name="email" /></label>
+      <label> Age: <input type="number" name="Age" /></label>
+      <label>
+        Course:
+        <select>
+          <option value="web">Web development</option>
+          <option value="Physics">Physics</option>
+          <option value="Chemistry">Chemistry</option>
+        </select>
+      </label>
+
+      <button type="submit">SUBMIT</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Course</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Samuel</td>
+          <td>Samuel@gmail.com</td>
+          <td>CRS</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Real</td>
+          <td>real@gmail.com</td>
+          <td>Mass communication</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>hareef</td>
+          <td>hareef@gmail.com</td>
+          <td>Computer Science</td>
+        </tr>
+      </tbody>
+    </table>
+    <div>
+  </body>
+</html>

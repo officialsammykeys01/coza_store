@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.one {
+    background-color: black;
+    color: floralwhite;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0px;
+
+}
+.one a {
+    color: floralwhite;
+    text-decoration: none;
+}
+.one ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.two {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    background-color: white;
+}
+.two-one {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.two-one ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    align-items: center;
+}
+.two-one a {
+    text-decoration: none;
+    color: rgb(103, 100, 100);
+}
+.two-two ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    
+}

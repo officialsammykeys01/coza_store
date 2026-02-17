@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: grid;
+    grid-template-columns: 33.3% 33.3% 33.3%;
+    
+}
+.container .item{
+    color: aliceblue;
+    font-size: 15px;font-family: sans-serif;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   text-transform: capitalize;
+
+}
+.container #item1{
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.JPogPMSOOv8g9WJdtLUluAHaEe?rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+.container #item2{
+   background-image: url(https://tse3.mm.bing.net/th/id/OIP.S16MwWFznloeMQVbOE-bugHaEp?w=3360&h=2108&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+.container #item3{
+   background-image: url(https://tse4.mm.bing.net/th/id/OIP.NgBuy5eMjTGt0-Mfqvi-_gHaEo?w=525&h=328&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+.container #item4{
+   background-image: url(https://tse2.mm.bing.net/th/id/OIP.7fWLGZ3g_nXvCX0wOo5cMAHaB2?w=1680&h=420&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+.container #item5{
+   background-image: url(https://tse4.mm.bing.net/th/id/OIP.b5-Pce8-sV598aqKxWD7rQHaEc?w=768&h=461&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+.container #item6{
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.Ncnvtj38suPUgbthAELjLQHaFy?w=1024&h=800&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+.container #item7{
+    background-image: url(https://i.pinimg.com/originals/52/12/5d/52125d25f4d62b19df97d8d08b32e19f.jpg);
+}
+.container #item8{
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.hZK_bt5JaA0UYizjUVWcuAHaG_?w=900&h=850&rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+.container #item9{
+   background-image: url(https://tse1.mm.bing.net/th/id/OIP.hZK_bt5JaA0UYizjUVWcuAHaG_?w=900&h=850&rs=1&pid=ImgDetMain&o=7&rm=3);
+}

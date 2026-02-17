@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .logo > ul{
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            list-style: none;
+            padding-right: 40px;
+        }
+        .logo > ul > li {
+            padding: 25px 5px;
+
+        }
+        .logo  > ul > li > a{
+            text-decoration: none;
+            color: grey;
+            font-weight: bold;
+            font-family: Verdana;
+        }
+        #search-me{
+            display: inline-block;
+            transform: scaleX(-1);
+            color: red;
+            font-size: 30px
+            
+        }
+        .brand-logo{
+            font-family: arial;
+            font-style: italic;
+            font-size: 26px;
+            display: flex;
+            justify-content: center;
+            height: 100px;
+            border-bottom: 1px solid grey;
+        }
+        .section > ul{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            align-items: center;
+
+        }
+        .section > ul > li > a{
+            text-decoration: none;
+            display: inline-block;
+            padding: 24px;
+            color: grey;
+            font-family: sans-serif;
+        }
+        select{
+            border: none;
+            color: grey;
+            font-size: 16px;
+
+        }
+    </style>
+</head>
+<body>
+    <header class="top">
+        <div class="logo">
+            <ul>
+                <li><a href="" id="search-me">&#8981;</a></li>
+                <li><a href="">|</a></li>
+                <li><a href="">f</a></li>
+                <li><a href="">t</a></li>
+                <li><a href="">in</a></li>
+            </ul>
+        </div>
+        
+        <div class="brand-logo">
+            <h1> Blaskan</h1>
+
+        </div>
+        <div class="section">
+            <ul>
+                <li><a href="">What's New</a></li>
+                <li><a href="">Lifestyle</a></li>
+                <li><a href="">Travel</a></li>
+                <li><select>
+                    <option value="">Level 1</option>
+                    <option value="">Level 2</option>
+                    <option value="">Level 3</option>
+                </select></li>
+            </ul>
+        </div>
+    </header>
+</body>
+</html>

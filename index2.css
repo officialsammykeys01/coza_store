@@ -1,0 +1,29 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.top-container{
+    display: flex;
+    justify-content: space-between;
+    font-family: sans-serif;
+    padding: 0 20px 10px 50px;
+}
+p{
+    font-size: 10px;
+}
+.team p{
+    color: orange;
+}
+.Bottom-header nav ul{
+    display: flex;
+    justify-content: center;
+    background-color: blue;
+    gap: 40px;
+    text-transform: uppercase;
+    list-style: none;
+}
+.Bottom-header nav ul li a{
+    font-size: 12px;
+
+}

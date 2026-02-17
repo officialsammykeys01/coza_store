@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+    width: 80%;
+}
+.container .item-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.container .item-container div{
+    background-color: aqua;
+    height: 200px;
+    width: 100%;
+}
+/* 
+    Media query for responsiveness
+    Breakpoints:
+    1200px and above - Large screens - above laptops/desktops
+    992px to 1199px - Medium screens - laptops/desktop
+    768px to 991px - Small screens - tablets
+
+
+
+    m
+
+*/
+@media screen and  {
+    
+}
